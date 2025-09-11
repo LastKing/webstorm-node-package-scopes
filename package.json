@@ -8,6 +8,7 @@
   },
   "private": true,
   "dependencies": {
+    "dayjs": "1.11.18",
     "egg-socket.io": "file:./lib/egg-socket.io"
   },
   "devDependencies": {

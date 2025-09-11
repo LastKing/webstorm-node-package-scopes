@@ -1,5 +1,5 @@
-const tool = require("tool");
+const dayjs = require("dayjs");
 
 console.log("Happy developing ✨");
 
-console.info(tool.currentDate());
+console.info(dayjs());
